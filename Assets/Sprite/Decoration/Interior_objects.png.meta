@@ -1,0 +1,1790 @@
+fileFormatVersion: 2
+guid: f8a06285430e1754aa6d6b12a25340d6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Interior_objects_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 369
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8f580d01f973d749920bf8603d375bd
+      internalID: 1846669277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_1
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 369
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b36208302d406f94c92db342abbccd68
+      internalID: -255160597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_2
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 369
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b55da2cd22114243a82797b226ac899
+      internalID: -545216961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_3
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 353
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ffd93b7c0a6c7d42ac2367a8214ac42
+      internalID: -1549391418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_4
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 353
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8faef772f33bda74bbea8a5d67b9212f
+      internalID: 1184856886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 353
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37af7be1e2911404fa175b6df274d28f
+      internalID: -161384531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_6
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 325
+        width: 68
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72cc0b74dded43048a67bb2c02666748
+      internalID: -1468056018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_7
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 339
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 903db7852772f1343ba2d5b7d3161d0e
+      internalID: -1675800331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_8
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 349
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71fb69b324ddc974ab0cb908b935924d
+      internalID: -851699400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_9
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 303
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeffb3d317383df41895606e250c9f82
+      internalID: -1208827744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_10
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 295
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74bf3934ae5dc554fba96774c7b4378e
+      internalID: 1302324582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_11
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 290
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 270b58d9c268973439691201f3ef506c
+      internalID: -1049121626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 291
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a99893e0ccc0f5643ab906fe6c2f9428
+      internalID: 1649117607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_13
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 291
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca05813f04abc5342a659e137a17c50d
+      internalID: 271821617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_14
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 339
+        width: 16
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5335064, y: 0.055448208}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 341d6ba90633c5943b5113fd6258156d
+      internalID: -1646437906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_15
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 335
+        width: 20
+        height: 42
+      alignment: 9
+      pivot: {x: 0.57594454, y: 0.0873057}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a950edbdd818efe4494b5bb95b2b6a55
+      internalID: -2037522642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_16
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 272
+        width: 48
+        height: 23
+      alignment: 9
+      pivot: {x: 0.50691, y: 0.06257563}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5c43ad63712c2744bbe3180eb6febb2
+      internalID: -414258049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_17
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 227
+        width: 53
+        height: 44
+      alignment: 9
+      pivot: {x: 0.49345124, y: 0.050368223}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff70b9eaf264f34a941aff0d6e1f57b
+      internalID: 1560165305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_18
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 225
+        width: 54
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5257099, y: 0.06469854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff21096affb4b045a6a4c2bce9aae4f
+      internalID: -816589135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 224
+        width: 57
+        height: 63
+      alignment: 9
+      pivot: {x: 0.535013, y: 0.07165406}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8370fbf0277ea04d9605a4b414e0719
+      internalID: -98828493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_20
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 226
+        width: 52
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5100755, y: 0.047686003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32888665f2cc5aa448f676d6614c78c1
+      internalID: -1756375990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_21
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 225
+        width: 54
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5071202, y: 0.07826184}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b09d6fe3c87dd894d96506319ec26dc2
+      internalID: -1817527653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_22
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 226
+        width: 55
+        height: 61
+      alignment: 9
+      pivot: {x: 0.55451995, y: 0.050355006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2c7ce9b5e0a5ea4485bb4831aec9a59
+      internalID: 540916780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_23
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 161
+        width: 52
+        height: 53
+      alignment: 9
+      pivot: {x: 0.5081693, y: 0.05917963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ff4450f42c9fc04a82a66bd58cd684a
+      internalID: 967487932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_24
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 178
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97a2e1d37311d04fb66b69ec14cff24
+      internalID: 133429563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_25
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 128
+        width: 15
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819fac577832e804b9fc8c547196293c
+      internalID: -1006245985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_26
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 96
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39b73e1f7f8bc943b9bdf0ed2ee0e9e
+      internalID: 1886741779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_27
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 63
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f1713747de99c042b1a65fc63519176
+      internalID: -502276292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_28
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 123
+        width: 64
+        height: 36
+      alignment: 9
+      pivot: {x: 0.53729486, y: 0.048512354}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da71369ee8106a44bfd2bfacc4c0b11
+      internalID: 1701125271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_29
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 122
+        width: 67
+        height: 35
+      alignment: 9
+      pivot: {x: 0.49830332, y: 0.10380947}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ab66c7c05db0a4e95a12f8e20684a1
+      internalID: 164505421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_30
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 131
+        width: 51
+        height: 25
+      alignment: 9
+      pivot: {x: 0.51560074, y: 0.122644655}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176dc84b5a3cf8547b96348ac8324d1d
+      internalID: -1190535985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_31
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 126
+        width: 52
+        height: 24
+      alignment: 9
+      pivot: {x: 0.49344268, y: 0.18269539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3cf13ba9e56a2a47b880c0abd87e70d
+      internalID: -1920722432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_32
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 89
+        width: 52
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5284154, y: 0.09166152}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4bd38cf50a3e8d4091f8a10a0fcb033
+      internalID: 2090703094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_33
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 89
+        width: 60
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5530418, y: 0.1379677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22a0bb9264b56a5419453a05eaa4b5e7
+      internalID: -515578473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_34
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 82
+        width: 74
+        height: 76
+      alignment: 9
+      pivot: {x: 0.49659678, y: 0.9954059}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70ce98c7217c83840aa37d88de6b0999
+      internalID: 1073901692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 51
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5064405, y: 0.076317415}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c655bab3cf15ccc4fbf47a4dfc056934
+      internalID: -1389021828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_36
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 52
+        width: 45
+        height: 27
+      alignment: 9
+      pivot: {x: 0.52408814, y: 0.13502997}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 730ec66be30485a489e5872dc50e5df8
+      internalID: 726196489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_37
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 33
+        width: 48
+        height: 44
+      alignment: 9
+      pivot: {x: 0.510108, y: 0.93007225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b99bca92a9ff6e43b7191ade90a88a8
+      internalID: -1154162940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_38
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 32
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36888e321036dc34a9aa1a0088bc1f36
+      internalID: -1522711860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_39
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 41
+        width: 23
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5369183, y: 0.067245275}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ccddadb7bfb30245bf2ef5be2d0d14e
+      internalID: -962623967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_40
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 41
+        width: 27
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5628967, y: 0.07544136}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 438e656e1d2c59942b089168a0d7ccdf
+      internalID: 804467821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_41
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 39
+        width: 26
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5186603, y: 0.1591984}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb8a1862cd9ca640bbebddb841567ff
+      internalID: 282612553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_42
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 7
+        width: 26
+        height: 22
+      alignment: 9
+      pivot: {x: 0.4743171, y: 0.16108145}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b226210850da84d9c8ae1aa7ffe262
+      internalID: -2058557002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_43
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 4
+        width: 26
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5128397, y: 0.19033241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2933748cda325034da3de286fbb0e8ca
+      internalID: -1949208831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_44
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 18
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb63e7d613f74204aa74ab3fbeeacd11
+      internalID: -152420484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_45
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 18
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de7416c91026209489d853862dfe6230
+      internalID: 866498402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_46
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 19
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0583a94081e09a64aae74778b28f6734
+      internalID: 708408561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_47
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 18
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37a811421a7e4b34abad0132bbde8d41
+      internalID: 25405519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_48
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13bd5817c22aade4aae1b3e50613a8ce
+      internalID: -700754773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_49
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 5
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eed60f46ccd164c4babfe6d741653566
+      internalID: -1495872783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_50
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 4
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ef46169addddf144a7c127e02ce84b7
+      internalID: -1997878826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_51
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 0
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d726419c2f331845aae558c465b8ebf
+      internalID: 1031252162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_52
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 0
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2e4c36a49bbb634e9a4a06984479d50
+      internalID: 1429135539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b217d074fdbea94698a896a6b6c2a44
+      internalID: -1885948276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_54
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 6
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0756d3492da365c46b664b92944380fd
+      internalID: -1849337195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_55
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 6
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051ff2c74d856d6449be81a06affe125
+      internalID: 688775238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_56
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 11
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0583f6ac114ede14689ac7ea386dca97
+      internalID: -1223729268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_57
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 12
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809a20b6fd4bdb9458d037a382a24fe1
+      internalID: -689336354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_58
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76844ed17a8ddb04aa8978390fe0b0ac
+      internalID: 1575170046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_59
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50bca13adf8b7594b890c65a1569ec18
+      internalID: -1490348790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_60
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 5
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbc4d72fc9638064cb1a5c0eaa584a99
+      internalID: -1636325674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_61
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 4
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdeb24d8907cf294095e3b2eebaa010f
+      internalID: 2066755080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_62
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 5
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f76efe94e7931cb4da6af5cf7738b028
+      internalID: 776292931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_63
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 1
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8f631dc5a41a0f46a24a62eeba70ee0
+      internalID: 1674166617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_64
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 165
+        width: 41
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5186663, y: 0.09182859}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61af4a89bf383694ea5c99f68275e1a6
+      internalID: -686343189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_65
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 166
+        width: 47
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5227968, y: 0.12784351}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff81e3e2fb2336640ac80e013d9f0582
+      internalID: -1446310369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_66
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 165
+        width: 45
+        height: 53
+      alignment: 9
+      pivot: {x: 0.56122535, y: 0.12744716}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b6aa98810219b542b80d97af4523ae1
+      internalID: -994582698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_67
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 162
+        width: 49
+        height: 54
+      alignment: 9
+      pivot: {x: 0.4437723, y: 0.10883557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b773e8029789f545bdf0c0cfaa8fbc6
+      internalID: -2004014005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_68
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 163
+        width: 47
+        height: 52
+      alignment: 9
+      pivot: {x: 0.52279633, y: 0.0790731}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db40a8d6ea320fb41a6cdcd104e5a538
+      internalID: -1535873758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_69
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 162
+        width: 54
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5680282, y: 0.06435541}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e467205b38129f4d9db75d1cc0a8f71
+      internalID: -579179506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 303
+        width: 62
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65f090e6853ddb44ca49f3f88c9313e0
+      internalID: 1228379058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Interior_objects_71
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 79
+        width: 62
+        height: 35
+      alignment: 9
+      pivot: {x: 0.52069587, y: 0.14385092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb57b31ea76ae94784d541c5f11f193
+      internalID: -1754001752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 24355b9fa1536b94c8071f3a6d6739db
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":1.0},"gridSpriteSize":{"x":96.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Hero_Idle_0: -1071302430762533504
+      Hero_Idle_1: 402119133011603176
+      Interior_objects_0: 1846669277
+      Interior_objects_1: -255160597
+      Interior_objects_10: 1302324582
+      Interior_objects_11: -1049121626
+      Interior_objects_12: 1649117607
+      Interior_objects_13: 271821617
+      Interior_objects_14: -1646437906
+      Interior_objects_15: -2037522642
+      Interior_objects_16: -414258049
+      Interior_objects_17: 1560165305
+      Interior_objects_18: -816589135
+      Interior_objects_19: -98828493
+      Interior_objects_2: -545216961
+      Interior_objects_20: -1756375990
+      Interior_objects_21: -1817527653
+      Interior_objects_22: 540916780
+      Interior_objects_23: 967487932
+      Interior_objects_24: 133429563
+      Interior_objects_25: -1006245985
+      Interior_objects_26: 1886741779
+      Interior_objects_27: -502276292
+      Interior_objects_28: 1701125271
+      Interior_objects_29: 164505421
+      Interior_objects_3: -1549391418
+      Interior_objects_30: -1190535985
+      Interior_objects_31: -1920722432
+      Interior_objects_32: 2090703094
+      Interior_objects_33: -515578473
+      Interior_objects_34: 1073901692
+      Interior_objects_35: -1389021828
+      Interior_objects_36: 726196489
+      Interior_objects_37: -1154162940
+      Interior_objects_38: -1522711860
+      Interior_objects_39: -962623967
+      Interior_objects_4: 1184856886
+      Interior_objects_40: 804467821
+      Interior_objects_41: 282612553
+      Interior_objects_42: -2058557002
+      Interior_objects_43: -1949208831
+      Interior_objects_44: -152420484
+      Interior_objects_45: 866498402
+      Interior_objects_46: 708408561
+      Interior_objects_47: 25405519
+      Interior_objects_48: -700754773
+      Interior_objects_49: -1495872783
+      Interior_objects_5: -161384531
+      Interior_objects_50: -1997878826
+      Interior_objects_51: 1031252162
+      Interior_objects_52: 1429135539
+      Interior_objects_53: -1885948276
+      Interior_objects_54: -1849337195
+      Interior_objects_55: 688775238
+      Interior_objects_56: -1223729268
+      Interior_objects_57: -689336354
+      Interior_objects_58: 1575170046
+      Interior_objects_59: -1490348790
+      Interior_objects_6: -1468056018
+      Interior_objects_60: -1636325674
+      Interior_objects_61: 2066755080
+      Interior_objects_62: 776292931
+      Interior_objects_63: 1674166617
+      Interior_objects_64: -686343189
+      Interior_objects_65: -1446310369
+      Interior_objects_66: -994582698
+      Interior_objects_67: -2004014005
+      Interior_objects_68: -1535873758
+      Interior_objects_69: -579179506
+      Interior_objects_7: -1675800331
+      Interior_objects_70: 1228379058
+      Interior_objects_71: -1754001752
+      Interior_objects_8: -851699400
+      Interior_objects_9: -1208827744
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

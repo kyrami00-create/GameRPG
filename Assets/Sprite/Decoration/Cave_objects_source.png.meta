@@ -1,0 +1,2053 @@
+fileFormatVersion: 2
+guid: 4807247115894d54ab100697b97ebaae
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cave_objects_source_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 733
+        width: 187
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0356fc7bdbf3e3b409c558c021a4204f
+      internalID: -2108113225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 255
+        width: 172
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0019571404}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba3fb70cb1261fb4eaa7470553b371a6
+      internalID: -1854511945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_2
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 254
+        width: 95
+        height: 93
+      alignment: 9
+      pivot: {x: 0.47577128, y: 0.048997447}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f47d106fb4a3c8d46a076b479236c25f
+      internalID: 64217631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_3
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 258
+        width: 58
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5529143, y: 0.07374708}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c235c68a021806745b301fce71bf29d5
+      internalID: 983166354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_4
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 257
+        width: 59
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5606865, y: 0.09363912}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa578d55d7afb5e4aadf7bd7a03a7bed
+      internalID: -1810948554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_5
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 254
+        width: 46
+        height: 92
+      alignment: 9
+      pivot: {x: 0.47220114, y: 0.052434508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72c6facb5caeb0440aa2ec40b3d4c48f
+      internalID: -311921035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_6
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 744
+        width: 69
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5664744, y: 0.013581228}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 777f2e736891d564385a39ba0d1520c7
+      internalID: 520060786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 161
+        width: 48
+        height: 91
+      alignment: 9
+      pivot: {x: 0.47348812, y: 0.038517542}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d840316a284ea449ac90164754deb1
+      internalID: 137004062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_8
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 159
+        width: 88
+        height: 93
+      alignment: 9
+      pivot: {x: 0.45661685, y: 0.042968422}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010e1ab72d5999e4bac8d41019661c45
+      internalID: 1213166828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_9
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 184
+        width: 75
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5101809, y: 0.06582731}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35b52c4ba5506fa42b2118c586fe0800
+      internalID: 1658715415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_10
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 178
+        width: 90
+        height: 74
+      alignment: 9
+      pivot: {x: 0.49999967, y: 0.9883934}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df67202c93a8b934489ae8389ffea932
+      internalID: -1268707347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_11
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 180
+        width: 67
+        height: 72
+      alignment: 9
+      pivot: {x: 0.515195, y: 0.70149106}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8cd34947b3a704aa553d809172b172
+      internalID: -611260951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_12
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 180
+        width: 61
+        height: 71
+      alignment: 9
+      pivot: {x: 0.48851588, y: 0.082331486}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b4603d5b06426c47924622ee099c03e
+      internalID: -851735579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_13
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 175
+        width: 58
+        height: 81
+      alignment: 9
+      pivot: {x: 0.4798705, y: 0.009938935}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6837aebc52842f94282a3c302b047f60
+      internalID: 1706741563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_14
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 182
+        width: 61
+        height: 65
+      alignment: 9
+      pivot: {x: 0.4923426, y: 0.07970041}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8fd080698c2b364eb64ec72f100f4a5
+      internalID: -1675019140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_15
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 177
+        width: 47
+        height: 77
+      alignment: 9
+      pivot: {x: 0.48012722, y: 0.0330006}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fbbeb3c636839640a6cdebfb4b1f3f3
+      internalID: 1741771042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 77
+        width: 50
+        height: 79
+      alignment: 9
+      pivot: {x: 0.475681, y: 0.047481295}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a16c870bb75253c46a55b9461e79fa82
+      internalID: -801652234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_17
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 739
+        width: 96
+        height: 109
+      alignment: 9
+      pivot: {x: 0.51318425, y: 0.021491654}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0535b1c5fc9d6a4c8b6de64fd4e40c7
+      internalID: -854491399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_18
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 82
+        width: 78
+        height: 74
+      alignment: 9
+      pivot: {x: 0.47193986, y: 0.069487594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7259f2cdcddd7a64fb91713605b0361d
+      internalID: -2143702236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_19
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 97
+        width: 87
+        height: 78
+      alignment: 9
+      pivot: {x: 0.50559086, y: 0.93649626}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bfc245112fe8c24f81bd650ccc5baef
+      internalID: -737356890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_20
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 99
+        width: 67
+        height: 77
+      alignment: 9
+      pivot: {x: 0.50726, y: 0.6768668}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3783b78f39dea6c4c9379a6fa8b646c6
+      internalID: 747277762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_21
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 102
+        width: 72
+        height: 73
+      alignment: 9
+      pivot: {x: 0.48311234, y: 0.09357275}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b2a51c1dab56d4186482d82c300122
+      internalID: 113830195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_22
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 101
+        width: 60
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5148743, y: 0.08934729}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc0b1e8d9a92af24fad4f946d87a3003
+      internalID: -1463060060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_23
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 98
+        width: 81
+        height: 73
+      alignment: 9
+      pivot: {x: 0.45041987, y: 0.047666054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b2ca3e5227ce946874f602e7a12edd
+      internalID: -1054413471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_24
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 98
+        width: 64
+        height: 79
+      alignment: 9
+      pivot: {x: 0.49489784, y: 0.010149606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: becc32f7200d29d41ac1d3e9e6fca65f
+      internalID: 1585812198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_25
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 27
+        height: 30
+      alignment: 9
+      pivot: {x: 0.52629256, y: 0.045673687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4120ce5174cc9e54780f22205133832c
+      internalID: 2087006197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_26
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 16
+        width: 15
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5189311, y: 0.038576007}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b15c9f197f522674ca78ae6fada2bdd5
+      internalID: -909908338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_27
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 17
+        width: 14
+        height: 15
+      alignment: 9
+      pivot: {x: 0.5202833, y: 0.045674514}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f0c128c550ad8047ac97264c599c37d
+      internalID: 1144560810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_28
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 16
+        width: 15
+        height: 16
+      alignment: 9
+      pivot: {x: 0.47160542, y: 0.047450066}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8fc244c5b412df4ab0561f52da2af31
+      internalID: 1049025007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_29
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 15
+        width: 17
+        height: 18
+      alignment: 9
+      pivot: {x: 0.45824298, y: 0.16083568}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 374a75c79ce3d8346aa0b0861fc101e3
+      internalID: -504721455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_30
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 34
+        width: 41
+        height: 48
+      alignment: 9
+      pivot: {x: 0.38511807, y: 0.021135965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfe1d3f4415049346a7e171ed2097f6f
+      internalID: -434851624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_31
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 36
+        width: 25
+        height: 45
+      alignment: 9
+      pivot: {x: 0.51507205, y: 0.05201399}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b5167e425370db498d08dcd6045114c
+      internalID: -812551846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_32
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 577
+        width: 74
+        height: 48
+      alignment: 9
+      pivot: {x: 0.34610933, y: 0.010969798}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48c15412adae5fa41916860b54d50cab
+      internalID: -42965346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_33
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 36
+        width: 28
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5201852, y: 0.056200407}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd0275f18e013a4f8dc18d1f77fde8e
+      internalID: 1580387521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 734
+        width: 191
+        height: 114
+      alignment: 9
+      pivot: {x: 0.35347775, y: 0.011779785}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe145f3561be00488ea320bdc14ab0f
+      internalID: 585930696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 625
+        width: 189
+        height: 106
+      alignment: 9
+      pivot: {x: 0.37025896, y: 0.048224684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 378a3e616d840804f8a6709528c53a6a
+      internalID: 761281816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_36
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 621
+        width: 190
+        height: 110
+      alignment: 9
+      pivot: {x: 0.36790514, y: 0.062030584}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e7af38249a813841bb34f8a673d7ce5
+      internalID: 2452410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_37
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 629
+        width: 60
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5432724, y: 0.036164526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aba9057af2b5f6248a49028934cb747e
+      internalID: -888315490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_38
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 629
+        width: 77
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5524518, y: 0.029465167}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d20efebdda77c3f4c973fb62e53316ae
+      internalID: 774221750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_39
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 739
+        width: 71
+        height: 105
+      alignment: 9
+      pivot: {x: 0.50981164, y: 0.052098446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b94cae48c7f75d54da3aa17f9ef6027c
+      internalID: -921549045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_40
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 549
+        width: 104
+        height: 64
+      alignment: 9
+      pivot: {x: 0.46654245, y: 0.017284393}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edebe9fa507da96439b1304e98513562
+      internalID: -133629075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_41
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 528
+        width: 55
+        height: 49
+      alignment: 9
+      pivot: {x: 0.499914, y: 0.023381447}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ab1f837e9b06c647b567ee6b974db2c
+      internalID: -59628858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_42
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 627
+        width: 98
+        height: 109
+      alignment: 9
+      pivot: {x: 0.5276452, y: 0.029407186}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 685dcba7e3c186145bf30e049722fbb3
+      internalID: -1663491272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_43
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 575
+        width: 57
+        height: 50
+      alignment: 9
+      pivot: {x: 0.46559438, y: 0.022194825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 859a2f893004a5f4ca3c083a4792f2cd
+      internalID: 1999857667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 471
+        width: 112
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13463415}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fbabf756df603b47a4e25fef49b3c3f
+      internalID: 1491760896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_48
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 481
+        width: 28
+        height: 27
+      alignment: 9
+      pivot: {x: 0.2964374, y: 0.10557274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78864436ecf90c64598ad182ac2eae19
+      internalID: 1496196990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_49
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 481
+        width: 28
+        height: 27
+      alignment: 9
+      pivot: {x: 0.3500072, y: 0.102794506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79ba9a17d55437648b137898a43e452c
+      internalID: -355876668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_50
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 478
+        width: 36
+        height: 48
+      alignment: 9
+      pivot: {x: 0.48785317, y: 0.11320623}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34bd4ff028f21974d8d90679e0249f0e
+      internalID: 272974386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_51
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 480
+        width: 34
+        height: 47
+      alignment: 9
+      pivot: {x: 0.43462417, y: 0.025765926}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35b895c817b547646a705c4d8d97996e
+      internalID: 2088684880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_52
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 481
+        width: 43
+        height: 42
+      alignment: 9
+      pivot: {x: 0.3110593, y: 0.031548638}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966682a160701e04e891cbe70ae3da22
+      internalID: 2062971717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_53
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 481
+        width: 42
+        height: 43
+      alignment: 9
+      pivot: {x: 0.34618124, y: 0.037890058}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc423179d88836349b08f7ce0882eac5
+      internalID: -758947116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_54
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 526
+        width: 31
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5149201, y: 0.051921844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d31fbfb7ccd8d4b4d88e04df4e81a07c
+      internalID: -1450222776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_55
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 529
+        width: 31
+        height: 46
+      alignment: 9
+      pivot: {x: 0.49005324, y: 0.037467625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffbd8584ef4a4a54fa052eb11df8d66e
+      internalID: -1910585697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_56
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 531
+        width: 41
+        height: 42
+      alignment: 9
+      pivot: {x: 0.4408629, y: 0.044141497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ca0f17e75865e4dbd1401b8a70063d
+      internalID: 109284765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_57
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 416
+        width: 74
+        height: 64
+      alignment: 9
+      pivot: {x: 0.48282087, y: 0.021749973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd837c4856fa5e941b6c928be78374c5
+      internalID: -1758298361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_58
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 576
+        width: 69
+        height: 50
+      alignment: 9
+      pivot: {x: 0.49769837, y: 0.0032019042}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cece1f3aff1920498278a7c4b32ce59
+      internalID: -1868807158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_59
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 414
+        width: 51
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5191387, y: 0.022382736}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c489589db47b74996949e23afa780d
+      internalID: 321007379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_60
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 414
+        width: 45
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5035509, y: 0.034961224}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42739e8d2d28a7a45b4e7eb5673d1588
+      internalID: -743580343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_61
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 416
+        width: 69
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4810685, y: 0.0053133965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf972bb9db427c848853cfa643878e6b
+      internalID: 1212992389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_62
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 416
+        width: 39
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5223451, y: 0.07939577}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f7edada99281c4f94f783292f8e2c6
+      internalID: 1973926313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_63
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 359
+        width: 95
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 783d973ff367bfe4fa63ca5a7eafe5f9
+      internalID: 1074959896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_64
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 359
+        width: 96
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5091588, y: 0.01681381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a6e383d0cbb3cc47b41841527800dfb
+      internalID: -1689017165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_65
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 387
+        width: 26
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 382c8f7528cb7bd4fbf4e960aaa09d8d
+      internalID: -1826477460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_66
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 352
+        width: 60
+        height: 64
+      alignment: 9
+      pivot: {x: 0.51259816, y: 0.03263712}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18224c12d8c160d429141b2362466f8f
+      internalID: -1436966708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_67
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 352
+        width: 34
+        height: 60
+      alignment: 9
+      pivot: {x: 0.52334505, y: 0.07665253}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18c1f758761534f4b9ec40848164f43d
+      internalID: 1192056637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_68
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 358
+        width: 69
+        height: 54
+      alignment: 9
+      pivot: {x: 0.6479218, y: 0.024035418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde51bf84ee67bd4b9e24d81b8c67783
+      internalID: -725896271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_69
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 518
+        width: 22
+        height: 31
+      alignment: 9
+      pivot: {x: 0.4905132, y: 0.050808813}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1299bdc818c94ce48a171f1565721ee1
+      internalID: -1974409902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_70
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 353
+        width: 29
+        height: 29
+      alignment: 9
+      pivot: {x: 0.5290654, y: 0.08852518}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfbf734d40491cf40a3b424b6c51fcdd
+      internalID: -1252572139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_71
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 351
+        width: 29
+        height: 33
+      alignment: 9
+      pivot: {x: 0.47461778, y: 0.0927198}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9d7dd1eda1a7a04a9379c14aae4b53a
+      internalID: -1757163462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 167
+        height: 93
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11c25ce58a057424697cff4b6e333a6b
+      internalID: -1248434595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_73
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 33
+        width: 46
+        height: 47
+      alignment: 9
+      pivot: {x: 0.36298138, y: 0.027111297}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a00c503fb48db44c985e3259e37d8b5
+      internalID: 1548451963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_74
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 0
+        width: 27
+        height: 34
+      alignment: 9
+      pivot: {x: 0.49578574, y: 0.018066034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4283aea1230588544a9cfe4720ad68e3
+      internalID: 1664069504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_98
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 0
+        width: 29
+        height: 31
+      alignment: 9
+      pivot: {x: 0.49135196, y: 0.099522784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 462e39c3d34313a479709a0efa53c286
+      internalID: -1125333067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_108
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 7
+        width: 69
+        height: 64
+      alignment: 9
+      pivot: {x: 0.519326, y: 0.06939185}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa36a81f8cd04dc40b39eb2a398026f8
+      internalID: -1542408903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_109
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 35
+        width: 36
+        height: 44
+      alignment: 9
+      pivot: {x: 0.49564108, y: 0.032775357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dcc7e57eec63874d983f5328659b347
+      internalID: 1201360987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_110
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 30
+        width: 39
+        height: 49
+      alignment: 9
+      pivot: {x: 0.54744625, y: 0.026703464}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 405343c4f9801ce488a65c2b73dee694
+      internalID: -1292235316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_111
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 30
+        width: 42
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5199025, y: 0.027231334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 850e8a4a336c2ec479d6c84ffd8c6164
+      internalID: -244678361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_112
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 36
+        width: 36
+        height: 39
+      alignment: 9
+      pivot: {x: 0.05456543, y: 0.05456455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c3d3557c29521642876d51882c386dd
+      internalID: 525528295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_113
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 34
+        width: 37
+        height: 41
+      alignment: 9
+      pivot: {x: 0.038513184, y: 0.06905123}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 016699712c4ea6b4e9598173a3e2f16b
+      internalID: -1754440226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_114
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 33
+        width: 46
+        height: 42
+      alignment: 9
+      pivot: {x: 0.47094992, y: 0.06870642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3602bd6ce57d2214db8adc137e66d4d8
+      internalID: -239162817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_115
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 32
+        width: 48
+        height: 43
+      alignment: 9
+      pivot: {x: 0.47525278, y: 0.071829684}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b33027e97351ec1489b1836fa19655ae
+      internalID: 1814281834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cave_objects_source_116
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 479
+        width: 39
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5132657, y: 0.08868408}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dbd49ca8f0d02f4fa19615fba8fa749
+      internalID: -1004054505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 24355b9fa1536b94c8071f3a6d6739db
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":12.0,"y":1.0},"gridSpriteSize":{"x":69.0,"y":64.0},"gridSpriteOffset":{"x":2.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Cave_objects_source_0: -2108113225
+      Cave_objects_source_1: -1854511945
+      Cave_objects_source_10: -1268707347
+      Cave_objects_source_100: 119690864
+      Cave_objects_source_101: 1408067084
+      Cave_objects_source_102: 705403007
+      Cave_objects_source_103: -1186846876
+      Cave_objects_source_104: -1839011407
+      Cave_objects_source_105: -568382955
+      Cave_objects_source_106: -1482189616
+      Cave_objects_source_107: -1858353986
+      Cave_objects_source_108: -1542408903
+      Cave_objects_source_109: 1201360987
+      Cave_objects_source_11: -611260951
+      Cave_objects_source_110: -1292235316
+      Cave_objects_source_111: -244678361
+      Cave_objects_source_112: 525528295
+      Cave_objects_source_113: -1754440226
+      Cave_objects_source_114: -239162817
+      Cave_objects_source_115: 1814281834
+      Cave_objects_source_116: -1004054505
+      Cave_objects_source_12: -851735579
+      Cave_objects_source_13: 1706741563
+      Cave_objects_source_14: -1675019140
+      Cave_objects_source_15: 1741771042
+      Cave_objects_source_16: -801652234
+      Cave_objects_source_17: -854491399
+      Cave_objects_source_18: -2143702236
+      Cave_objects_source_19: -737356890
+      Cave_objects_source_2: 64217631
+      Cave_objects_source_20: 747277762
+      Cave_objects_source_21: 113830195
+      Cave_objects_source_22: -1463060060
+      Cave_objects_source_23: -1054413471
+      Cave_objects_source_24: 1585812198
+      Cave_objects_source_25: 2087006197
+      Cave_objects_source_26: -909908338
+      Cave_objects_source_27: 1144560810
+      Cave_objects_source_28: 1049025007
+      Cave_objects_source_29: -504721455
+      Cave_objects_source_3: 983166354
+      Cave_objects_source_30: -434851624
+      Cave_objects_source_31: -812551846
+      Cave_objects_source_32: -42965346
+      Cave_objects_source_33: 1580387521
+      Cave_objects_source_34: 585930696
+      Cave_objects_source_35: 761281816
+      Cave_objects_source_36: 2452410
+      Cave_objects_source_37: -888315490
+      Cave_objects_source_38: 774221750
+      Cave_objects_source_39: -921549045
+      Cave_objects_source_4: -1810948554
+      Cave_objects_source_40: -133629075
+      Cave_objects_source_41: -59628858
+      Cave_objects_source_42: -1663491272
+      Cave_objects_source_43: 1999857667
+      Cave_objects_source_44: -2064135303
+      Cave_objects_source_45: 1491760896
+      Cave_objects_source_46: 110598318
+      Cave_objects_source_47: 1905691993
+      Cave_objects_source_48: 1496196990
+      Cave_objects_source_49: -355876668
+      Cave_objects_source_5: -311921035
+      Cave_objects_source_50: 272974386
+      Cave_objects_source_51: 2088684880
+      Cave_objects_source_52: 2062971717
+      Cave_objects_source_53: -758947116
+      Cave_objects_source_54: -1450222776
+      Cave_objects_source_55: -1910585697
+      Cave_objects_source_56: 109284765
+      Cave_objects_source_57: -1758298361
+      Cave_objects_source_58: -1868807158
+      Cave_objects_source_59: 321007379
+      Cave_objects_source_6: 520060786
+      Cave_objects_source_60: -743580343
+      Cave_objects_source_61: 1212992389
+      Cave_objects_source_62: 1973926313
+      Cave_objects_source_63: 1074959896
+      Cave_objects_source_64: -1689017165
+      Cave_objects_source_65: -1826477460
+      Cave_objects_source_66: -1436966708
+      Cave_objects_source_67: 1192056637
+      Cave_objects_source_68: -725896271
+      Cave_objects_source_69: -1974409902
+      Cave_objects_source_7: 137004062
+      Cave_objects_source_70: -1252572139
+      Cave_objects_source_71: -1757163462
+      Cave_objects_source_72: -1248434595
+      Cave_objects_source_73: 1548451963
+      Cave_objects_source_74: 1664069504
+      Cave_objects_source_75: -655708164
+      Cave_objects_source_76: -873107006
+      Cave_objects_source_77: 1265446749
+      Cave_objects_source_78: 1312333792
+      Cave_objects_source_79: 1066085073
+      Cave_objects_source_8: 1213166828
+      Cave_objects_source_80: -991451272
+      Cave_objects_source_81: 1974673716
+      Cave_objects_source_82: 2042093848
+      Cave_objects_source_83: -1505547835
+      Cave_objects_source_84: -1892572079
+      Cave_objects_source_85: -1136148274
+      Cave_objects_source_86: 30796512
+      Cave_objects_source_87: -5218343
+      Cave_objects_source_88: -1561180758
+      Cave_objects_source_89: -287772962
+      Cave_objects_source_9: 1658715415
+      Cave_objects_source_90: 602605116
+      Cave_objects_source_91: -1107678206
+      Cave_objects_source_92: -2090673793
+      Cave_objects_source_93: 78249901
+      Cave_objects_source_94: -1736254168
+      Cave_objects_source_95: 1552554560
+      Cave_objects_source_96: -689732294
+      Cave_objects_source_97: 295741728
+      Cave_objects_source_98: -1125333067
+      Cave_objects_source_99: -622874488
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
